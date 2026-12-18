@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日芽 RiYa · Support / 技术支持</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #111111;
+      --secondary: #6e6e73;
+      --accent: #34c759;
+      --pill: #e9e9ed;
+      --border: rgba(60, 60, 67, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #ffffff;
+        --secondary: #98989f;
+        --accent: #30d158;
+        --pill: #2c2c2e;
+        --border: rgba(255, 255, 255, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 32px;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--secondary);
+      font-size: 15px;
+      margin: 0;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--pill);
+      border-radius: 999px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--secondary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--card);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      border: 0.5px solid var(--border);
+    }
+    h2 {
+      font-size: 17px;
+      margin: 0 0 12px;
+    }
+    p, li {
+      font-size: 14px;
+      color: var(--secondary);
+      margin: 0 0 8px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+    .qa strong {
+      display: block;
+      color: var(--text);
+      margin: 14px 0 4px;
+      font-size: 14px;
+    }
+    .qa strong:first-child { margin-top: 0; }
+    footer {
+      text-align: center;
+      color: var(--secondary);
+      font-size: 12px;
+      margin-top: 28px;
+    }
+    [data-lang] { display: none; }
+    html[data-active-lang="zh"] [data-lang="zh"] { display: block; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1>日芽 RiYa</h1>
+        <p class="subtitle" data-lang="zh">极简婴儿喂养与成长记录 · 无广告 · 无订阅 · 数据仅存本机</p>
+        <p class="subtitle" data-lang="en">Minimalist Baby Feeding &amp; Growth Tracker · No Ads · No Subscriptions</p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-zh" type="button" onclick="setLang('zh')">中文</button>
+        <button id="btn-en" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <!-- Chinese Content -->
+    <div data-lang="zh">
+      <section class="card qa">
+        <h2>常见问题（FAQ）</h2>
+        <strong>1. 换手机后如何恢复已购买的日芽 Pro？</strong>
+        <p>在新 iPhone 上登录购买时使用的同一个 Apple 账号，打开日芽 →「设置」→「通用与关于」→ 点击「恢复购买」即可免费恢复全部 Pro 权益。</p>
+
+        <strong>2. 如何与家人实时同步宝宝记录？</strong>
+        <p>在「设置 → iCloud 家庭共享」中开启 iCloud 同步，点击「邀请家人」并发送邀请给家人的 Apple 账号即可跨网络实时同步。同一 Wi-Fi 下也可开启「局域网家庭同步」输入相同 4 位配对码进行近场同步。</p>
+
+        <strong>3. iCloud 同步提示异常怎么办？</strong>
+        <p>请确认两台手机均已登录 Apple 账号、系统设置中已允许「日芽」使用 iCloud，且 iCloud 储存空间未满。修改数据后下拉首页或在 iCloud 家庭共享页点击「立即同步」即可手动刷新。</p>
+
+        <strong>4. 如何切换中英文界面？</strong>
+        <p>日芽默认跟随 iOS 系统语言；也可以随时在「设置 → 通用与关于 → 语言」中切换「跟随系统 / 简体中文 / English」，无需重启 App。</p>
+
+        <strong>5. 桌面小组件如何切换宝宝？</strong>
+        <p>在 iPhone 主屏幕长按日芽小组件 → 点击「编辑小组件」→ 选择需要展示的宝宝即可。</p>
+      </section>
+
+      <section class="card">
+        <h2>联系与反馈</h2>
+        <p>如果你在使用中遇到任何问题、同步疑问或功能建议，欢迎发邮件联系开发者（通常 48 小时内回复）：</p>
+        <p>技术支持邮箱：<a href="mailto:onlonslices@icloud.com">onlonslices@icloud.com</a></p>
+        <p style="margin-top: 12px;">
+          <a href="./privacy.html?lang=zh">查看隐私政策（Privacy Policy） →</a>
+        </p>
+      </section>
+
+      <footer>
+        © 2026 RiYa · 日芽。所有参考生长曲线与疫苗信息仅作日常记录参考，不构成医疗诊断或专业建议。
+      </footer>
+    </div>
+
+    <!-- English Content -->
+    <div data-lang="en">
+      <section class="card qa">
+        <h2>Frequently Asked Questions</h2>
+        <strong>1. How do I restore RiYa Pro on a new iPhone?</strong>
+        <p>Sign in with the same Apple Account used for your purchase, open RiYa → Settings → General &amp; About → tap <em>Restore Purchases</em> to unlock Pro at no extra cost.</p>
+
+        <strong>2. How do I sync records with family members?</strong>
+        <p>Go to Settings → iCloud Family Sharing, turn on iCloud Sync, and tap <em>Invite</em> to share a baby profile with your family's Apple Account over Wi-Fi or cellular. You can also use Local Wi-Fi Sync on the same network with a shared 4-digit pairing code.</p>
+
+        <strong>3. What if iCloud sync shows an error?</strong>
+        <p>Make sure both devices are signed in to iCloud, iCloud Drive is enabled for RiYa in iOS Settings, and iCloud storage is not full. Pull down on the Log screen or tap <em>Sync Now</em> inside iCloud Family Sharing to refresh manually.</p>
+
+        <strong>4. How do I change the app language?</strong>
+        <p>RiYa follows your iOS system language by default. You can switch between Follow System, Simplified Chinese, and English anytime in Settings → General &amp; About → Language.</p>
+
+        <strong>5. How do I choose a baby for the Home Screen widget?</strong>
+        <p>Long-press the RiYa widget on your Home Screen → tap <em>Edit Widget</em> → choose a specific baby or <em>Follow Active Baby</em>.</p>
+      </section>
+
+      <section class="card">
+        <h2>Contact &amp; Support</h2>
+        <p>Have a question, sync issue, or feature suggestion? Email the developer directly (typical reply within 48 hours):</p>
+        <p>Support Email: <a href="mailto:onlonslices@icloud.com">onlonslices@icloud.com</a></p>
+        <p style="margin-top: 12px;">
+          <a href="./privacy.html?lang=en">Read Privacy Policy →</a>
+        </p>
+      </section>
+
+      <footer>
+        © 2026 RiYa. WHO growth charts and vaccination schedules are for everyday parenting record-keeping only and do not constitute medical advice.
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute("data-active-lang", lang);
+      document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
+      document.getElementById("btn-zh").classList.toggle("active", lang === "zh");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+    }
+    (function init() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get("lang");
+      if (q === "en" || q === "zh") {
+        setLang(q);
+      } else {
+        var nav = (navigator.language || "zh").toLowerCase();
+        setLang(nav.startsWith("zh") ? "zh" : "en");
+      }
+    })();
+  </script>
+</body>
+</html>
