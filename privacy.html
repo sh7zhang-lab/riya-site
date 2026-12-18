@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日芽 RiYa · Privacy Policy / 隐私政策</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #111111;
+      --secondary: #6e6e73;
+      --accent: #34c759;
+      --pill: #e9e9ed;
+      --border: rgba(60, 60, 67, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #ffffff;
+        --secondary: #98989f;
+        --accent: #30d158;
+        --pill: #2c2c2e;
+        --border: rgba(255, 255, 255, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .meta { color: var(--secondary); font-size: 13px; margin: 0; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--pill);
+      border-radius: 999px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--secondary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--card);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      border: 0.5px solid var(--border);
+    }
+    h2 { font-size: 17px; margin: 0 0 10px; }
+    p, li { font-size: 14px; color: var(--secondary); margin: 0 0 8px; }
+    ul { padding-left: 18px; margin: 0 0 8px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    footer { text-align: center; color: var(--secondary); font-size: 12px; margin-top: 24px; }
+    [data-lang] { display: none; }
+    html[data-active-lang="zh"] [data-lang="zh"] { display: block; }
+    html[data-active-lang="en"] [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <div data-lang="zh">
+          <h1>日芽（RiYa）隐私政策</h1>
+          <p class="meta">生效日期：2026 年 12 月 18 日 · <a href="./index.html?lang=zh">返回技术支持</a></p>
+        </div>
+        <div data-lang="en">
+          <h1>RiYa Privacy Policy</h1>
+          <p class="meta">Effective Date: December 18, 2026 · <a href="./index.html?lang=en">Back to Support</a></p>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-zh" type="button" onclick="setLang('zh')">中文</button>
+        <button id="btn-en" type="button" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+
+    <!-- Chinese Policy -->
+    <div data-lang="zh">
+      <section class="card">
+        <h2>一、核心原则：零后端服务器，不收集你的个人数据</h2>
+        <p>日芽是一款注重隐私的纯本地 iOS 育儿记录工具。我们<strong>不要求注册账号、不设自有后端服务器、不收集分析或行为追踪数据、不接入任何第三方广告或统计 SDK</strong>。</p>
+        <p>你在日芽中录入的宝宝姓名、出生日期、喂养、睡眠、尿布、体温、喂药、体格与疫苗接种记录，默认全部仅储存在你自己的设备本地。</p>
+      </section>
+
+      <section class="card">
+        <h2>二、同步能力与权限说明</h2>
+        <ul>
+          <li><strong>iCloud 家庭共享（可选）</strong>：当你主动开启 iCloud 同步或邀请家人共享时，数据将通过苹果官方 CloudKit 服务存储在你本人的 iCloud 私有与受邀共享数据库中，受苹果 iCloud 安全机制保护，开发者无法读取、访问或导出你的任何云端数据。</li>
+          <li><strong>本地网络权限（可选）</strong>：仅在你主动开启「局域网家庭同步」时使用苹果 MultipeerConnectivity 框架，在同一局域网内与输入相同 4 位配对码的家人设备直接点对点同步，数据不经过任何公网服务器。</li>
+          <li><strong>相册写入权限（仅添加）</strong>：仅在你主动点击「保存到相册」导出每日记录长图或疫苗记录图时使用，日芽不会读取你相册中的任何已有照片。</li>
+          <li><strong>本地通知权限（可选）</strong>：仅用于你主动设置的喂药时间提醒，通知完全在设备本地调度，不向第三方推送服务器发送数据。</li>
+          <li><strong>应用内购买（StoreKit）</strong>：日芽 Pro 的一次买断与恢复购买完全由 Apple App Store 处理，我们不会接触或存储你的银行卡、账单或支付信息。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>三、数据控制与删除</h2>
+        <p>你对自己的数据拥有完全控制权：可以随时在应用内编辑、删除单条记录或宝宝档案，也可以通过导出 CSV 备份全部数据。卸载应用将清除本地数据；如需清除 iCloud 中的同步副本，可在系统「设置 → Apple 账号 → iCloud」中管理日芽的储存空间。</p>
+      </section>
+
+      <section class="card">
+        <h2>四、健康与医疗免责声明</h2>
+        <p>日芽中的生长发育曲线参考世界卫生组织 WHO（2006）儿童生长标准，疫苗时间表参考国家免疫规划儿童免疫程序。所有曲线、参考值、体温标示与喂药提醒仅用于日常记录辅助，不构成任何医疗诊断、治疗或专业用药建议。如宝宝身体不适，请及时就医。</p>
+      </section>
+
+      <section class="card">
+        <h2>五、联系我们</h2>
+        <p>如对本隐私政策有任何疑问，请发邮件联系：<a href="mailto:onlonslices@icloud.com">onlonslices@icloud.com</a></p>
+      </section>
+
+      <footer>© 2026 RiYa · 日芽</footer>
+    </div>
+
+    <!-- English Policy -->
+    <div data-lang="en">
+      <section class="card">
+        <h2>1. Zero Servers &amp; No Data Collection</h2>
+        <p><strong>RiYa</strong> is a local-first iOS baby care tracker built around privacy. We <strong>do not operate developer-owned backend servers, do not require account registration, do not collect personal data or analytics, and include zero third-party advertising or tracking SDKs</strong>.</p>
+        <p>All baby profiles, feeding logs, sleep sessions, diaper notes, temperature logs, growth measurements, medicine reminders, and vaccination records stay stored locally on your device by default.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Optional Sync &amp; System Permissions</h2>
+        <ul>
+          <li><strong>iCloud Family Sharing (Optional)</strong>: When you enable iCloud Sync or invite caregivers, records are stored exclusively in your private and shared Apple CloudKit databases protected by Apple iCloud security. The developer cannot read, access, or export your cloud data.</li>
+          <li><strong>Local Network (Optional)</strong>: Used only when you enable Local Wi-Fi Sync (Apple MultipeerConnectivity) to sync peer-to-peer with family devices on the same Wi-Fi using a matching 4-digit pairing code.</li>
+          <li><strong>Photos Add-Only Access (Optional)</strong>: Used solely when you tap <em>Save to Photos</em> to export a daily summary or vaccination image. RiYa never reads your existing photo library.</li>
+          <li><strong>Local Notifications (Optional)</strong>: Used only for medicine reminders you configure; notifications are scheduled locally on device without any third-party push server.</li>
+          <li><strong>In-App Purchases (Apple StoreKit)</strong>: Upgrading to RiYa Pro and restoring purchases are handled entirely by Apple. We never see or store payment or billing details.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Your Control &amp; Deletion</h2>
+        <p>You can edit or delete any record or baby profile inside the app at any time, or export a full CSV backup. Uninstalling RiYa removes local device data. To remove synced iCloud copies, manage RiYa storage in iOS Settings → Apple Account → iCloud.</p>
+      </section>
+
+      <section class="card">
+        <h2>4. Health &amp; Medical Disclaimer</h2>
+        <p>Growth charts reference the WHO (2006) Child Growth Standards, and default vaccination schedules reference standard immunization guidelines. All charts, percentiles, temperature indicators, and reminders are for everyday parenting record-keeping only and do not constitute medical diagnosis or advice. Always consult a pediatrician for health concerns.</p>
+      </section>
+
+      <section class="card">
+        <h2>5. Contact</h2>
+        <p>For any privacy questions, please contact: <a href="mailto:onlonslices@icloud.com">onlonslices@icloud.com</a></p>
+      </section>
+
+      <footer>© 2026 RiYa</footer>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute("data-active-lang", lang);
+      document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
+      document.getElementById("btn-zh").classList.toggle("active", lang === "zh");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+    }
+    (function init() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get("lang");
+      if (q === "en" || q === "zh") {
+        setLang(q);
+      } else {
+        var nav = (navigator.language || "zh").toLowerCase();
+        setLang(nav.startsWith("zh") ? "zh" : "en");
+      }
+    })();
+  </script>
+</body>
+</html>
